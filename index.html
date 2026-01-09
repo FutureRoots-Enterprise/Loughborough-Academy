@@ -9,7 +9,7 @@
     :root{--primary:#1B2838;--secondary:#F5F1E8;--accent:#B87333;--bg:#F8F7F5;--text:#222;--text-light:#555;--border:#E0DCD4;--white:#FFF}
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'Source Sans Pro',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
-    h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--primary)}
+    h1,h2,h3,h4,h5{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--primary)}
     .wrap{display:flex;min-height:100vh}
     .side{width:280px;background:var(--primary);color:var(--white);position:fixed;height:100vh;overflow-y:auto;padding:2rem 0}
     .logo{padding:0 1.5rem 2rem;border-bottom:1px solid rgba(255,255,255,.1);cursor:pointer}
@@ -22,7 +22,7 @@
     .nl:hover{background:rgba(255,255,255,.05);color:var(--white)}
     .nl.active{background:rgba(255,255,255,.1);color:var(--white);border-left-color:var(--accent)}
     .nl-sub{padding-left:2.5rem;font-size:.9rem}
-    main{margin-left:280px;flex:1;padding:3rem 4rem;max-width:1000px}
+    main{margin-left:280px;flex:1;padding:3rem 4rem;max-width:1100px}
     .pg{display:none}.pg.active{display:block}
     .hero{margin-bottom:3rem;padding-bottom:2rem;border-bottom:1px solid var(--border)}
     .hero h1{font-size:2.5rem;margin-bottom:.5rem}
@@ -33,20 +33,21 @@
     .mi{width:18px;height:18px;color:var(--accent)}
     section{margin-bottom:3rem}
     section h2{font-size:1.75rem;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent);display:inline-block}
-    section h3{font-size:1.3rem;margin:2rem 0 1rem}
+    section h3{font-size:1.3rem;margin:2rem 0 1rem;color:var(--primary)}
+    section h4{font-size:1.1rem;margin:1.5rem 0 .75rem}
     p{margin-bottom:1rem}
-    ul{margin:1rem 0 1rem 1.5rem}
+    ul,ol{margin:1rem 0 1rem 1.5rem}
     li{margin-bottom:.5rem}
     table{width:100%;border-collapse:collapse;margin:1.5rem 0;background:var(--white);font-size:.9rem}
     th,td{padding:.6rem .75rem;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
     th{background:var(--primary);color:var(--white);font-weight:600}
     tr:hover td{background:var(--secondary)}
     .hb{background:var(--secondary);border-left:4px solid var(--accent);padding:1.5rem;margin:1.5rem 0}
-    .hb h4{margin-bottom:.5rem}
+    .hb h4{margin-bottom:.5rem;margin-top:0}
     .cg{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:1.5rem}
     .card{background:var(--white);border:1px solid var(--border);padding:1.5rem;transition:.3s;cursor:pointer}
     .card:hover{box-shadow:0 4px 20px rgba(0,0,0,.08);transform:translateY(-2px)}
-    .card h4{font-size:1.1rem;margin-bottom:.5rem}
+    .card h4{font-size:1.1rem;margin-bottom:.5rem;margin-top:0}
     .card p{font-size:.9rem;color:var(--text-light);margin:0}
     .ca{width:40px;height:3px;background:var(--accent);margin-bottom:1rem}
     .sr{display:flex;gap:2rem;margin:2rem 0;flex-wrap:wrap}
@@ -59,7 +60,7 @@
     .dh h4{color:var(--white);margin:0;font-size:1.1rem}
     .dh span{font-size:.9rem;opacity:.8;display:block;margin-top:.25rem}
     .dcn{padding:1.5rem}
-    .at{margin:1rem 0}
+    .at{margin:1rem 0;width:100%}
     .at td:first-child{width:100px;font-weight:600;color:var(--text-light)}
     .oc{background:var(--secondary);padding:1rem;margin-top:1rem}
     .oc h5{font-size:.9rem;margin-bottom:.5rem;color:var(--primary)}
@@ -74,7 +75,7 @@
     .ft{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--text-light)}
     .ag{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:1.5rem 0}
     .ac{background:var(--white);border:1px solid var(--border);padding:1.5rem}
-    .ac h4{font-size:1.15rem;margin-bottom:.75rem}
+    .ac h4{font-size:1.15rem;margin-bottom:.75rem;margin-top:0}
     .ac p{font-size:.9rem;color:var(--text-light);margin-bottom:.75rem}
     .al{margin:0;padding-left:1.25rem}
     .al li{font-size:.9rem;margin-bottom:.25rem}
@@ -89,7 +90,9 @@
     .ccn ul{margin:.5rem 0 .5rem 1.25rem}
     .ccn li{font-size:.9rem;margin-bottom:.25rem}
     .gb{background:#FFF8E7;border:1px solid #E6D5A8;padding:1.5rem;margin:1.5rem 0}
-    .gb h4{color:#8B6914;margin-bottom:.75rem}
+    .gb h4{color:#8B6914;margin-bottom:.75rem;margin-top:0}
+    .tb{background:var(--white);border:1px solid var(--border);padding:1.5rem;margin:1.5rem 0}
+    .tb h4{margin-top:0;margin-bottom:.75rem}
     @media(max-width:900px){.side{width:100%;height:auto;position:relative}main{margin-left:0;padding:2rem}.cg,.ag{grid-template-columns:1fr}.sr{flex-direction:column}}
   </style>
 </head>
@@ -116,6 +119,7 @@
         <div class="nl" data-page="spe" onclick="sp('spe')">Special Experiences</div>
       </div>
       <div class="ns">
+        <div class="nl" data-page="out" onclick="sp('out')">Programme Outcomes</div>
         <div class="nl" data-page="par" onclick="sp('par')">Partnership Information</div>
       </div>
     </nav>
@@ -127,14 +131,14 @@
         <div class="meta">
           <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg><span>2 Weeks</span></div>
           <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg><span>Loughborough University, UK</span></div>
-          <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197"/></svg><span>Ages 13-17</span></div>
-          <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0"/></svg><span>50-100 students/session</span></div>
+          <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197"/></svg><span>Ages 13–17</span></div>
+          <div class="meta-i"><svg class="mi" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0"/></svg><span>50–100 students/session</span></div>
         </div>
       </header>
       <section><h2>About the Programme</h2>
-        <p>The Loughborough Innovation Academy is a premium 2-week residential summer programme for international students aged 13-17. Positioned as "Experience University Before University," the programme offers ambitious students a genuine university preview combining academic excellence, enrichment activities, and cultural immersion across three UK countries.</p>
-        <div class="hb"><h4>Programme Dates & Fee</h4><p style="margin:0"><strong>Session 1:</strong> 12-25 July 2026 | <strong>Session 2:</strong> 26 July - 8 August 2026<br><strong>Programme Fee:</strong> £5,000 all-inclusive | <strong>Capacity:</strong> 50-100 students per session</p></div>
-        <div class="sr"><div class="stat"><div class="sn">28+</div><div class="sl">Academic Hours</div></div><div class="stat"><div class="sn">4</div><div class="sl">Academic Tracks</div></div><div class="stat"><div class="sn">3</div><div class="sl">UK Countries</div></div><div class="stat"><div class="sn">8</div><div class="sl">Teaching Days</div></div></div>
+        <p>The Loughborough Innovation Academy is a premium 2-week residential summer programme for international students aged 13–17. Positioned as "Experience University Before University," the programme offers ambitious students a genuine university preview combining academic excellence, enrichment activities, and cultural immersion across three UK countries.</p>
+        <div class="hb"><h4>Programme Dates & Fee</h4><p style="margin:0"><strong>Session 1:</strong> 12–25 July 2026 | <strong>Session 2:</strong> 26 July – 8 August 2026<br><strong>Programme Fee:</strong> £5,000 all-inclusive | <strong>Capacity:</strong> 50–100 students per session<br><strong>Accommodation:</strong> Loughborough University Campus</p></div>
+        <div class="sr"><div class="stat"><div class="sn">28</div><div class="sl">Academic Hours</div></div><div class="stat"><div class="sn">4</div><div class="sl">Academic Tracks</div></div><div class="stat"><div class="sn">3</div><div class="sl">UK Countries</div></div><div class="stat"><div class="sn">8</div><div class="sl">Teaching Days</div></div></div>
       </section>
       <section><h2>Partnership Structure</h2>
         <table><tbody>
@@ -142,6 +146,11 @@
           <tr><td style="font-weight:600">Loughborough Sport</td><td>Special experiences, sports programming, wellness activities, coaching staff, and sports facilities</td></tr>
           <tr><td style="font-weight:600">Timipado Ltd</td><td>Cultural excursions, evening activities, programme coordination, marketing, recruitment, and commercial operations</td></tr>
         </tbody></table>
+      </section>
+      <section><h2>University Provision</h2>
+        <p>All academic tracks delivered as a complete package by Loughborough University:</p>
+        <ul><li><strong>Staffing</strong> — Qualified instructors/demonstrators for all teaching sessions</li><li><strong>Facilities</strong> — Teaching rooms, computer labs (where needed), and specialist spaces</li><li><strong>Materials</strong> — All consumables, software licenses, printing, and project resources</li><li><strong>Equipment</strong> — Projectors, screens, and any specialist equipment required</li><li><strong>Assessment</strong> — Portfolio review, judging panels, and certification</li></ul>
+        <p>This ensures consistent quality aligned with Loughborough University's academic standards.</p>
       </section>
       <section><h2>Academic Tracks</h2>
         <p>Students select ONE academic track for the full two weeks. Each track delivers 28 hours of instruction through project-based learning, culminating in portfolio deliverables and a Certificate of Completion.</p>
@@ -151,17 +160,10 @@
           <div class="card" onclick="sp('ent')"><div class="ca"></div><h4>Enterprise & Leadership</h4><p>Business strategy, leadership, entrepreneurship.</p></div>
           <div class="card" onclick="sp('glo')"><div class="ca"></div><h4>Global Studies & Psychology</h4><p>Human behaviour, cultures, global issues.</p></div>
         </div>
-        <div class="hb" style="margin-top:2rem"><h4>Student Devices</h4><p style="margin:0"><strong>Students are strongly encouraged to bring their own laptop or tablet.</strong> University computer facilities available as backup.</p></div>
-      </section>
-      <section><h2>University Provision</h2>
-        <p>All academic tracks delivered as a complete package by Loughborough University:</p>
-        <ul><li><strong>Staffing</strong> - Qualified instructors/demonstrators</li><li><strong>Facilities</strong> - Teaching rooms, computer labs, specialist spaces</li><li><strong>Materials</strong> - Consumables, software licenses, project resources</li><li><strong>Equipment</strong> - Projectors, screens, specialist equipment</li><li><strong>Assessment</strong> - Portfolio review, judging panels, certification</li></ul>
-      </section>
-      <section><h2>Programme Outcomes</h2>
-        <ul><li><strong>Certificate of Completion</strong> - Loughborough Innovation Academy credential</li><li><strong>Project Portfolio</strong> - Skills and achievements in chosen track</li><li><strong>University Experience</strong> - Authentic preview of campus life</li><li><strong>Cultural Immersion</strong> - Three-country exploration</li><li><strong>International Network</strong> - Connections with global peers</li></ul>
+        <div class="hb" style="margin-top:2rem"><h4>Student Devices</h4><p style="margin:0"><strong>Students are strongly encouraged to bring their own laptop or tablet.</strong> Personal devices allow students to continue working on projects during free time, keep all software and files for use after the programme, and work comfortably on familiar equipment. University computer facilities available as backup. Minimum requirements: any laptop or tablet with a modern web browser and internet capability.</p></div>
       </section>
       <div class="cta"><h3>Partnership Information</h3><p>For staffing requirements, next steps, and formal agreements.</p><button class="btn" onclick="sp('par')">View Partnership Details</button></div>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- TIMETABLE -->
@@ -169,286 +171,552 @@
       <header class="hero"><h1>Sample Timetable</h1><p class="hero-sub">Two-Week Programme Structure</p></header>
       <section><h2>Daily Schedule</h2>
         <table><thead><tr><th>Time</th><th>Activity</th></tr></thead><tbody>
-          <tr><td>7:00-9:00am</td><td>Wake up, breakfast, morning routine</td></tr>
-          <tr><td>9:00am-12:30pm</td><td><strong>Academic Track Sessions</strong></td></tr>
-          <tr><td>12:30-2:00pm</td><td>Lunch</td></tr>
-          <tr><td>2:00-5:00pm</td><td><strong>Enrichment Activities</strong> (Sports/Wellness/Creative/English)</td></tr>
-          <tr><td>5:00-6:30pm</td><td>Free time / Assignment work</td></tr>
-          <tr><td>6:30-7:30pm</td><td>Dinner</td></tr>
-          <tr><td>7:30-9:00pm</td><td>Evening social activities</td></tr>
-          <tr><td>9:00-10:00pm</td><td>Free time</td></tr>
+          <tr><td>7:00–9:00am</td><td>Wake up, breakfast, morning routine</td></tr>
+          <tr><td>9:00am–12:30pm</td><td><strong>Academic Track Sessions</strong></td></tr>
+          <tr><td>12:30–2:00pm</td><td>Lunch</td></tr>
+          <tr><td>2:00–5:00pm</td><td><strong>Enrichment Activities</strong> (Sports/Wellness/Creative/English)</td></tr>
+          <tr><td>5:00–6:30pm</td><td>Free time / Assignment work</td></tr>
+          <tr><td>6:30–7:30pm</td><td>Dinner</td></tr>
+          <tr><td>7:30–9:00pm</td><td>Evening social activities</td></tr>
+          <tr><td>9:00–10:00pm</td><td>Free time</td></tr>
           <tr><td>10:00pm</td><td>Lights out</td></tr>
         </tbody></table>
       </section>
       <section><h2>Two-Week Overview</h2>
         <table><thead><tr><th>Day</th><th>Date</th><th>Morning</th><th>Afternoon</th><th>Evening</th></tr></thead><tbody>
-          <tr><td><strong>Day 0</strong></td><td>Sun 12 Jul</td><td>-</td><td>Arrival & Check-in</td><td>Welcome Dinner</td></tr>
+          <tr><td><strong>Day 0</strong></td><td>Sun 12 Jul</td><td>—</td><td>Arrival & Check-in</td><td>Welcome Dinner, Icebreakers</td></tr>
           <tr><td><strong>Day 1</strong></td><td>Mon 13 Jul</td><td>Academic Track</td><td>Enrichment Choice</td><td>Social Activities</td></tr>
           <tr><td><strong>Day 2</strong></td><td>Tue 14 Jul</td><td>Academic Track</td><td>Enrichment Choice</td><td>Social Activities</td></tr>
-          <tr><td><strong>Day 3</strong></td><td>Wed 15 Jul</td><td>-</td><td><span class="sp">LONDON EXCURSION</span></td><td>Social Activities</td></tr>
+          <tr><td><strong>Day 3</strong></td><td>Wed 15 Jul</td><td>—</td><td><span class="sp">LONDON EXCURSION</span></td><td>Social Activities</td></tr>
           <tr><td><strong>Day 4</strong></td><td>Thu 16 Jul</td><td>Academic Track</td><td><span class="sp">SPORT SCIENCE DAY</span></td><td>Social Activities</td></tr>
           <tr><td><strong>Day 5</strong></td><td>Fri 17 Jul</td><td>Academic Track</td><td><span class="sp">CAMPUS DISCOVERY</span></td><td>Social Activities</td></tr>
-          <tr><td><strong>Day 6</strong></td><td>Sat 18 Jul</td><td>-</td><td><span class="sp">EDINBURGH EXCURSION</span></td><td>Dinner in Edinburgh</td></tr>
-          <tr><td><strong>Day 7</strong></td><td>Sun 19 Jul</td><td>-</td><td>Town Visit</td><td>Career Talks</td></tr>
+          <tr><td><strong>Day 6</strong></td><td>Sat 18 Jul</td><td>—</td><td><span class="sp">EDINBURGH EXCURSION</span></td><td>Dinner in Edinburgh</td></tr>
+          <tr><td><strong>Day 7</strong></td><td>Sun 19 Jul</td><td>—</td><td>Town Visit / Enrichment</td><td>Career Talks Session</td></tr>
           <tr><td><strong>Day 8</strong></td><td>Mon 20 Jul</td><td>Academic Track</td><td>Enrichment Choice</td><td>Social Activities</td></tr>
           <tr><td><strong>Day 9</strong></td><td>Tue 21 Jul</td><td>Academic Track</td><td>Enrichment Choice</td><td>Social Activities</td></tr>
-          <tr><td><strong>Day 10</strong></td><td>Wed 22 Jul</td><td>-</td><td><span class="sp">CARDIFF EXCURSION</span></td><td>Dinner in Cardiff</td></tr>
+          <tr><td><strong>Day 10</strong></td><td>Wed 22 Jul</td><td>—</td><td><span class="sp">CARDIFF EXCURSION</span></td><td>Dinner in Cardiff</td></tr>
           <tr><td><strong>Day 11</strong></td><td>Thu 23 Jul</td><td>Academic Track</td><td><span class="sp">SPORTS SCIENCE LAB</span></td><td>Social Activities</td></tr>
-          <tr><td><strong>Day 12</strong></td><td>Fri 24 Jul</td><td>Final Presentations</td><td>Portfolio Completion</td><td><span class="sp">GRADUATION</span></td></tr>
-          <tr><td><strong>Day 13</strong></td><td>Sat 25 Jul</td><td>Checkout</td><td>Departures by 1pm</td><td>-</td></tr>
+          <tr><td><strong>Day 12</strong></td><td>Fri 24 Jul</td><td>Final Presentations</td><td>Portfolio Completion</td><td><span class="sp">GRADUATION & DISCO</span></td></tr>
+          <tr><td><strong>Day 13</strong></td><td>Sat 25 Jul</td><td>Breakfast & Checkout</td><td>Departures by 1:00pm</td><td>—</td></tr>
         </tbody></table>
       </section>
       <section><h2>Academic Teaching Days</h2>
         <table><thead><tr><th>Week</th><th>Teaching Days</th><th>Hours/Day</th><th>Total</th></tr></thead><tbody>
-          <tr><td>Week 1</td><td>Mon, Tue, Thu, Fri (Days 1,2,4,5)</td><td>3.5 hrs</td><td>14 hrs</td></tr>
-          <tr><td>Week 2</td><td>Mon, Tue, Thu, Fri (Days 8,9,11,12)</td><td>3.5 hrs</td><td>14 hrs</td></tr>
-          <tr style="background:var(--secondary)"><td><strong>Total</strong></td><td><strong>8 teaching days</strong></td><td>-</td><td><strong>28 hrs</strong></td></tr>
+          <tr><td>Week 1</td><td>Mon, Tue, Thu, Fri (Days 1, 2, 4, 5)</td><td>3.5 hrs</td><td>14 hrs</td></tr>
+          <tr><td>Week 2</td><td>Mon, Tue, Thu, Fri (Days 8, 9, 11, 12)</td><td>3.5 hrs</td><td>14 hrs</td></tr>
+          <tr style="background:var(--secondary)"><td><strong>Total</strong></td><td><strong>8 teaching days</strong></td><td>—</td><td><strong>28 hrs</strong></td></tr>
         </tbody></table>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+      <section><h2>Special Experiences Summary</h2>
+        <table><thead><tr><th>Day</th><th>Experience</th><th>Description</th></tr></thead><tbody>
+          <tr><td>Day 4</td><td>Sport Science Day</td><td>Performance Nutrition, Sports Psychology, Strength & Conditioning workshops</td></tr>
+          <tr><td>Day 5</td><td>Campus Discovery</td><td>DigiLabs tour, university facility exploration, innovation hubs</td></tr>
+          <tr><td>Day 11</td><td>Sports Science Lab</td><td>Lab tour, performance testing, Guest Lecture: Ben Ahern</td></tr>
+          <tr><td>Day 12</td><td>Graduation Ceremony</td><td>Final presentations, certificates, celebration</td></tr>
+        </tbody></table>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- ENGINEERING -->
     <div id="eng" class="pg">
       <header class="hero"><h1>Engineering Design & Innovation</h1><p class="hero-sub">Theme: "Design Your World"</p><p class="hero-dept">Delivered by Wolfson School of Mechanical, Electrical and Manufacturing Engineering</p></header>
       <section><h2>Programme Description</h2>
-        <p>Students become product designers, creating things they actually want to own. Starting with beginner-friendly tools that deliver instant success, they progress to professional software used by real engineers at companies like Dyson, Jaguar Land Rover, and McLaren.</p>
-        <div class="hb"><h4>Software Progression</h4><p style="margin:0"><strong>Week 1:</strong> Tinkercad | <strong>Week 2:</strong> OnShape/Fusion 360</p></div>
+        <p>Students become product designers, creating things they actually want to own. Starting with beginner-friendly tools that deliver instant success, they progress to professional software used by real engineers at companies like Dyson, Jaguar Land Rover, and McLaren. The programme balances creativity with engineering fundamentals, culminating in a team design competition.</p>
+        <div class="hb"><h4>Software Progression</h4><p style="margin:0"><strong>Week 1:</strong> Tinkercad | <strong>Week 2:</strong> OnShape/Fusion 360 introduction<br><strong>Final Deliverable:</strong> Design portfolio + team project presentation</p></div>
         <h3>Key Learning Themes</h3>
-        <ul><li>Design thinking process (Understand, Ideas, Choose, Make, Test)</li><li>CAD modelling from beginner to professional tools</li><li>Materials and sustainability awareness</li><li>Engineering problem-solving</li><li>Teamwork and presentation skills</li></ul>
+        <ul><li>Design thinking process (Understand → Ideas → Choose → Make → Test)</li><li>CAD modelling from beginner to professional tools</li><li>Materials and sustainability awareness</li><li>Engineering problem-solving</li><li>Teamwork and presentation skills</li></ul>
       </section>
-      <section><h2>Week 1: Design Skills Bootcamp</h2>
-        <div class="dc"><div class="dh"><h4>Day 1 - "Welcome to Design"</h4><span>Get students excited and creating within the first hour</span></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:30</td><td><strong>Icebreaker: "Bad Design Hunt"</strong></td></tr><tr><td>9:30-10:00</td><td><strong>What Do Engineers Actually Do?</strong> - Dyson, Apple, car designers</td></tr><tr><td>10:15-10:45</td><td><strong>Tinkercad Setup & Orientation</strong></td></tr><tr><td>10:45-11:45</td><td><strong>Challenge #1: Design Your Name</strong> in 3D</td></tr><tr><td>11:45-12:30</td><td><strong>Show & Tell + Voting</strong></td></tr></table>
-          <div class="oc"><h5>Learning Outcomes</h5><ul><li>Navigate Tinkercad confidently</li><li>Create and manipulate basic 3D shapes</li><li>Understand engineering = creative problem solving</li></ul></div>
-          <p class="pi">Portfolio: 3D Name design + screenshot</p>
+      
+      <section><h2>Week 1: Design Skills Bootcamp</h2><p><em>Individual challenges building core skills</em></p>
+        <div class="dc"><div class="dh"><h4>Day 1 — "Welcome to Design"</h4><span>Get students excited and creating within the first hour</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:30</td><td><strong>Icebreaker: "Bad Design Hunt"</strong> — Students share examples of badly designed products</td></tr><tr><td>9:30–10:00</td><td><strong>What Do Engineers Actually Do?</strong> — Video clips showing Dyson, Apple, car designers at work</td></tr><tr><td>10:15–10:45</td><td><strong>Tinkercad Setup & Orientation</strong> — Account creation, interface tour, basic navigation</td></tr><tr><td>10:45–11:45</td><td><strong>Challenge #1: Design Your Name</strong> — Create name/initials in 3D. Learn: shapes, grouping, moving, resizing</td></tr><tr><td>11:45–12:15</td><td><strong>Show & Tell + Voting</strong> — "Most Creative," "Cleanest Design," "Most Complex"</td></tr><tr><td>12:15–12:30</td><td><strong>Wrap-up & Preview</strong></td></tr></table>
+          <div class="oc"><h5>Learning Outcomes</h5><ul><li>Navigate Tinkercad confidently</li><li>Create and manipulate basic 3D shapes</li><li>Understand that engineering = creative problem solving</li></ul></div>
+          <p class="pi">Portfolio: 3D Name/Initials design file + screenshot</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 2 - "Design for You"</h4><span>First "real" product design - something useful</span></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:45</td><td><strong>Design Thinking Introduction</strong></td></tr><tr><td>9:45-10:15</td><td><strong>Brief: Phone/Tablet Stand</strong></td></tr><tr><td>10:30-10:50</td><td><strong>Sketch First</strong> - 3 different ideas on paper</td></tr><tr><td>10:50-11:50</td><td><strong>Build in Tinkercad</strong></td></tr><tr><td>11:50-12:30</td><td><strong>Testing & Iteration</strong></td></tr></table>
+        
+        <div class="dc"><div class="dh"><h4>Day 2 — "Design for You"</h4><span>First "real" product design - something useful</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Quick Review & Warm-up</strong> — Speed challenge: Who can make a perfect sphere in 2 minutes?</td></tr><tr><td>9:20–9:45</td><td><strong>Design Thinking Introduction</strong> — 5 simple steps with real product examples</td></tr><tr><td>9:45–10:15</td><td><strong>The Brief: Phone/Tablet Stand</strong> — What makes a good stand?</td></tr><tr><td>10:30–10:50</td><td><strong>Sketch First</strong> — Paper sketching - 3 different ideas</td></tr><tr><td>10:50–11:50</td><td><strong>Build in Tinkercad</strong> — New skills: holes, alignment, workplane</td></tr><tr><td>11:50–12:20</td><td><strong>Testing & Iteration</strong> — Does it work? Peer feedback</td></tr><tr><td>12:20–12:30</td><td><strong>Gallery Walk</strong></td></tr></table>
           <p class="pi">Portfolio: Phone stand design (multiple versions) + sketches</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 4 - "Design That Lasts"</h4><span>Introduce sustainability</span></div><div class="dcn">
-          <table class="at"><tr><td>9:25-9:50</td><td><strong>Why Materials Matter</strong></td></tr><tr><td>9:50-10:15</td><td><strong>The Problem with Stuff</strong></td></tr><tr><td>10:30-10:50</td><td><strong>Design Detective Activity</strong></td></tr><tr><td>11:00-12:00</td><td><strong>Challenge #2: Redesign something wasteful</strong></td></tr><tr><td>12:00-12:30</td><td><strong>Pitch Your Redesign</strong> - 60-second pitches</td></tr></table>
-          <p class="pi">Portfolio: Sustainable redesign with "before vs after"</p>
+        
+        <div class="dc"><div class="dh"><h4>Day 4 — "Design That Lasts"</h4><span>Introduce sustainability through relatable lens</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:25</td><td><strong>Warm-up Challenge</strong> — Speed build: Create a chair in 10 minutes</td></tr><tr><td>9:25–9:50</td><td><strong>Why Materials Matter</strong> — Why is your phone case plastic? Why are bridges steel?</td></tr><tr><td>9:50–10:15</td><td><strong>The Problem with Stuff</strong> — Where does stuff go when thrown away?</td></tr><tr><td>10:30–10:50</td><td><strong>Design Detective Activity</strong> — Groups examine everyday products</td></tr><tr><td>10:50–11:00</td><td><strong>Challenge #2 Brief</strong> — Redesign something wasteful</td></tr><tr><td>11:00–12:00</td><td><strong>Design & Build</strong> — Sketch then build in Tinkercad</td></tr><tr><td>12:00–12:25</td><td><strong>Pitch Your Redesign</strong> — 60-second pitches</td></tr></table>
+          <p class="pi">Portfolio: Sustainable redesign with "before vs after" comparison + written explanation</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 5 - "Level Up: Pro Tools"</h4><span>Introduction to professional CAD software</span></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:45</td><td><strong>OnShape/Fusion 360 Orientation</strong></td></tr><tr><td>9:45-10:45</td><td><strong>Guided Tutorials</strong> - sketch, extrude, fillets, holes</td></tr><tr><td>10:45-11:30</td><td><strong>Challenge #3: Recreate Phone Stand</strong> in pro software</td></tr><tr><td>12:00-12:30</td><td><strong>Week 1 Reflection + Week 2 Preview</strong></td></tr></table>
-          <p class="pi">Portfolio: Professional software model + Week 1 reflection</p>
+        
+        <div class="dc"><div class="dh"><h4>Day 5 — "Level Up: Pro Tools"</h4><span>Introduction to professional CAD software</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Tinkercad vs Pro Software</strong> — Show same product in both</td></tr><tr><td>9:15–9:45</td><td><strong>OnShape/Fusion 360 Orientation</strong> — Account setup, interface tour</td></tr><tr><td>9:45–10:00</td><td><strong>Guided Tutorial: Simple Object</strong> — Sketch + extrude</td></tr><tr><td>10:15–10:45</td><td><strong>Guided Tutorial: Adding Features</strong> — Fillets, holes, cuts</td></tr><tr><td>10:45–11:30</td><td><strong>Challenge #3: Recreate Phone Stand</strong> — Rebuild in professional software</td></tr><tr><td>11:30–12:00</td><td><strong>Exploration Time</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Week 1 Reflection</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Week 2 Preview</strong></td></tr></table>
+          <p class="pi">Portfolio: Professional software version of phone stand + Week 1 reflection</p>
         </div></div>
       </section>
-      <section><h2>Week 2: Team Design Challenge</h2>
-        <p><em>"The LIA Design Competition"</em> - Teams of 3-4 choose ONE challenge:</p>
-        <table><thead><tr><th>Challenge</th><th>Description</th></tr></thead><tbody>
-          <tr><td><strong>Gamer's Paradise</strong></td><td>Desk accessory for gamers - controller stand, headset holder, cable organiser</td></tr>
-          <tr><td><strong>School Survival Kit</strong></td><td>Something for school life - locker organiser, bag accessory, study tool</td></tr>
-          <tr><td><strong>Eco Innovator</strong></td><td>Reusable product replacing something disposable</td></tr>
-          <tr><td><strong>Pet Project</strong></td><td>Something for pets - food bowl, toy, carrier accessory</td></tr>
+
+      <section><h2>Week 2: Team Design Challenge</h2><p><em>"The LIA Design Competition"</em></p>
+        <h3>The Brief</h3>
+        <p>Teams of 3–4 students choose ONE design challenge:</p>
+        <table><thead><tr><th>Challenge</th><th>Description</th><th>Appeal</th></tr></thead><tbody>
+          <tr><td>🎮 <strong>Gamer's Paradise</strong></td><td>Desk accessory for gamers — controller stand, headset holder, cable organiser</td><td>Gaming enthusiasts</td></tr>
+          <tr><td>🎒 <strong>School Survival Kit</strong></td><td>Something for school life — locker organiser, bag accessory, study tool</td><td>Practical problem-solvers</td></tr>
+          <tr><td>🌱 <strong>Eco Innovator</strong></td><td>Reusable product replacing something disposable</td><td>Sustainability-minded</td></tr>
+          <tr><td>🐾 <strong>Pet Project</strong></td><td>Something for pets — food bowl, toy, carrier accessory</td><td>Animal lovers</td></tr>
         </tbody></table>
         <div class="hb"><h4>Requirements</h4><ul style="margin:0"><li>Must be realistic for 3D printing/manufacture</li><li>Must solve a real problem</li><li>Must include multiple components OR one moving part</li><li>Must be presented professionally</li></ul></div>
+
+        <div class="dc"><div class="dh"><h4>Day 8 — "Team Up & Define"</h4><span>Form teams, choose challenge, understand the problem</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Week 2 Kickoff</strong> — Competition format, judging criteria, prizes</td></tr><tr><td>9:15–9:45</td><td><strong>Team Formation</strong> — Choose challenge, form teams, create team name</td></tr><tr><td>9:45–10:15</td><td><strong>Understanding Your User</strong> — Create "user profile"</td></tr><tr><td>10:30–11:00</td><td><strong>Research Sprint</strong> — What solutions exist?</td></tr><tr><td>11:00–11:30</td><td><strong>Problem Definition</strong> — "We are designing _____ for _____ because _____"</td></tr><tr><td>11:30–12:15</td><td><strong>Brainstorm Blitz</strong> — Each person sketches 5 ideas</td></tr><tr><td>12:15–12:30</td><td><strong>Team Check-in</strong></td></tr></table>
+          <p class="pi">Team Deliverable: User profile, problem statement, idea sketches (minimum 15 per team)</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 9 — "Choose & Develop"</h4><span>Select best concept and start building</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Decision Matrix</strong> — Score concepts against criteria</td></tr><tr><td>9:20–9:45</td><td><strong>Team Decision Time</strong> — Select ONE concept</td></tr><tr><td>9:45–10:15</td><td><strong>Detailed Sketching</strong> — Develop with dimensions, features</td></tr><tr><td>10:30–10:45</td><td><strong>Work Allocation</strong> — Split work fairly</td></tr><tr><td>10:45–12:00</td><td><strong>CAD Development Session 1</strong> — Start building</td></tr><tr><td>12:00–12:20</td><td><strong>Progress Check</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Planning</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Decision matrix, detailed concept sketches, initial CAD model</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 11 — "Build & Refine"</h4><span>Complete design and prepare presentation</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–10:15</td><td><strong>CAD Development Session 2</strong> — Complete the model</td></tr><tr><td>10:30–11:00</td><td><strong>Design Review Swap</strong> — Teams pair for peer review</td></tr><tr><td>11:00–11:30</td><td><strong>Refinement Time</strong></td></tr><tr><td>11:30–11:45</td><td><strong>Presentation Prep Introduction</strong></td></tr><tr><td>11:45–12:20</td><td><strong>Presentation Development</strong> — Create slides, assign roles</td></tr><tr><td>12:20–12:30</td><td><strong>Final Prep</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Completed CAD model, rendered images, presentation draft</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 12 — "Present & Celebrate"</h4><span>Final presentations and celebration</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Final Prep Time</strong></td></tr><tr><td>9:20–9:30</td><td><strong>Competition Setup</strong> — Introduce judges</td></tr><tr><td>9:30–11:00</td><td><strong>Team Presentations</strong> — 5–7 minutes + 3 minutes Q&A</td></tr><tr><td>11:00–11:15</td><td><strong>Break + Judging</strong></td></tr><tr><td>11:15–11:45</td><td><strong>People's Choice Voting</strong></td></tr><tr><td>11:45–12:00</td><td><strong>Awards Ceremony</strong> — Best Overall, Most Innovative, Best Presentation, People's Choice, Most Improved</td></tr><tr><td>12:00–12:20</td><td><strong>Portfolio Completion</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Celebration & Close</strong></td></tr></table>
+        </div></div>
       </section>
-      <section><h2>Judging Criteria</h2>
-        <table><thead><tr><th>Criteria</th><th>Points</th></tr></thead><tbody>
-          <tr><td>Problem Solving</td><td>/20</td></tr><tr><td>Creativity</td><td>/20</td></tr><tr><td>Technical Quality</td><td>/20</td></tr><tr><td>Presentation</td><td>/20</td></tr><tr><td>Teamwork</td><td>/20</td></tr>
+
+      <section><h2>Assessment & Judging</h2>
+        <table><thead><tr><th>Criteria</th><th>Description</th><th>Points</th></tr></thead><tbody>
+          <tr><td>Problem Solving</td><td>Does it solve the identified problem?</td><td>/20</td></tr>
+          <tr><td>Creativity</td><td>Is it original and innovative?</td><td>/20</td></tr>
+          <tr><td>Technical Quality</td><td>Is the CAD model well-made and realistic?</td><td>/20</td></tr>
+          <tr><td>Presentation</td><td>Communicated clearly and professionally?</td><td>/20</td></tr>
+          <tr><td>Teamwork</td><td>Did everyone contribute effectively?</td><td>/20</td></tr>
         </tbody></table>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+
+      <section><h2>Portfolio Contents</h2>
+        <table><thead><tr><th>Item</th><th>Day</th><th>Type</th></tr></thead><tbody>
+          <tr><td>3D Name Design</td><td>Day 1</td><td>Individual</td></tr>
+          <tr><td>Phone Stand (with iterations)</td><td>Day 2</td><td>Individual</td></tr>
+          <tr><td>Sustainable Redesign + Explanation</td><td>Day 4</td><td>Individual</td></tr>
+          <tr><td>Professional Software Model</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Week 1 Reflection</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Team Project Documentation</td><td>Week 2</td><td>Team</td></tr>
+          <tr><td>Individual Contribution Statement</td><td>Day 12</td><td>Individual</td></tr>
+          <tr><td>Final Reflection</td><td>Day 12</td><td>Individual</td></tr>
+        </tbody></table>
+      </section>
+
+      <section><h2>Differentiation</h2>
+        <div class="tb"><h4>For Advanced Students</h4><ul><li>Use professional software earlier</li><li>Add complexity: moving parts, assemblies</li><li>Peer mentoring role</li><li>Bonus challenges: animation, rendering</li></ul></div>
+        <div class="tb"><h4>For Students Needing Support</h4><ul><li>Continue with Tinkercad throughout</li><li>Pair with stronger teammate</li><li>Simplified challenges with more scaffolding</li><li>Additional instructor check-ins</li></ul></div>
+      </section>
+
+      <section><h2>Resources Required</h2>
+        <h3>Software (All Free)</h3>
+        <table><thead><tr><th>Software</th><th>Purpose</th><th>Access</th></tr></thead><tbody>
+          <tr><td>Tinkercad</td><td>Beginner 3D modelling (Week 1)</td><td>Browser-based, free accounts at tinkercad.com</td></tr>
+          <tr><td>OnShape</td><td>Professional CAD (Week 2)</td><td>Browser-based, free educational accounts</td></tr>
+          <tr><td>Fusion 360</td><td>Alternative professional CAD</td><td>Desktop install, free educational license</td></tr>
+        </tbody></table>
+        <h3>Staffing</h3>
+        <table><thead><tr><th>Role</th><th>Quantity</th><th>Responsibilities</th></tr></thead><tbody>
+          <tr><td>Lead Instructor</td><td>1 per track</td><td>Deliver main teaching, oversee curriculum, lead demonstrations</td></tr>
+          <tr><td>Demonstrators/TAs</td><td>2–3 per track</td><td>Circulate during activities, provide 1-to-1 support, assist with technical issues</td></tr>
+        </tbody></table>
+        <h3>Physical Materials</h3>
+        <table><thead><tr><th>Item</th><th>Quantity</th><th>Purpose</th></tr></thead><tbody>
+          <tr><td>A4/A3 Paper</td><td>10 sheets per student</td><td>Sketching activities</td></tr>
+          <tr><td>Pencils/Pens</td><td>1 per student</td><td>Sketching</td></tr>
+          <tr><td>Rulers</td><td>1 per 2 students</td><td>Technical sketching</td></tr>
+          <tr><td>Coloured markers</td><td>1 set per table</td><td>Annotating designs</td></tr>
+          <tr><td>Sticky notes</td><td>2 pads per table</td><td>Brainstorming</td></tr>
+          <tr><td>Flipchart paper</td><td>2 sheets per team</td><td>Team brainstorming</td></tr>
+        </tbody></table>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- AI & CYBERSECURITY -->
     <div id="ai" class="pg">
       <header class="hero"><h1>AI & Cybersecurity</h1><p class="hero-sub">Theme: "Smart Tech, Safe Tech"</p></header>
       <section><h2>Programme Description</h2>
-        <p>Students explore the technologies shaping their world - from AI assistants to security systems. The programme balances wonder (what AI can do) with responsibility (how to use and protect technology wisely).</p>
-        <div class="hb"><h4>Tools</h4><p style="margin:0"><strong>AI:</strong> Teachable Machine, ChatGPT/Claude | <strong>Coding:</strong> Python via Replit</p></div>
+        <p>Students explore the technologies shaping their world — from AI assistants they use daily to the security systems protecting their data. Starting with visual, no-code AI tools that deliver instant results, they progress to understanding how to stay safe online and get a taste of real programming. The programme balances wonder (what AI can do) with responsibility (how to use and protect technology wisely).</p>
+        <div class="hb"><h4>Tools & Software</h4><p style="margin:0"><strong>AI:</strong> Teachable Machine, ChatGPT/Claude exploration | <strong>Coding:</strong> Python via Replit<br><strong>Final Deliverable:</strong> Digital portfolio + team project presentation</p></div>
         <h3>Key Learning Themes</h3>
-        <ul><li>Understanding how AI actually works</li><li>Training AI models without writing code</li><li>Cybersecurity awareness and digital safety</li><li>Introduction to Python programming</li><li>Ethical considerations in technology</li></ul>
+        <ul><li>Understanding how AI actually works (demystifying the "magic")</li><li>Training AI models without writing code</li><li>Cybersecurity awareness and digital safety</li><li>Introduction to Python programming</li><li>Ethical considerations in technology</li></ul>
       </section>
-      <section><h2>Week 1: Skills Bootcamp</h2>
-        <div class="dc"><div class="dh"><h4>Day 1 - "Welcome to AI"</h4></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:30</td><td><strong>Icebreaker: "AI or Human?"</strong></td></tr><tr><td>9:30-10:00</td><td><strong>What Actually IS AI?</strong> - pattern recognition + prediction</td></tr><tr><td>10:15-10:45</td><td><strong>AI All Around You</strong> - Spotify, TikTok, gaming</td></tr><tr><td>10:45-11:30</td><td><strong>Hands-On: Exploring AI Tools</strong></td></tr><tr><td>11:30-12:00</td><td><strong>Challenge #1: AI Art Director</strong></td></tr></table>
-          <p class="pi">Portfolio: AI Art output + prompt</p>
+
+      <section><h2>Week 1: Skills Bootcamp</h2><p><em>Individual challenges building core skills</em></p>
+        <div class="dc"><div class="dh"><h4>Day 1 — "Welcome to AI"</h4><span>Demystify AI and get hands-on with tools students already use</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:30</td><td><strong>Icebreaker: "AI or Human?"</strong> — Show examples, can students tell what's AI-generated?</td></tr><tr><td>9:30–10:00</td><td><strong>What Actually IS Artificial Intelligence?</strong> — AI = pattern recognition + prediction</td></tr><tr><td>10:15–10:45</td><td><strong>AI All Around You</strong> — Spotify, TikTok, Google, Snapchat filters, gaming</td></tr><tr><td>10:45–11:30</td><td><strong>Hands-On: Exploring AI Tools</strong> — ChatGPT/Claude, AI image generators</td></tr><tr><td>11:30–12:00</td><td><strong>Challenge #1: AI Art Director</strong> — Create specific scene through clever prompting</td></tr><tr><td>12:00–12:20</td><td><strong>Gallery & Voting</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up & Preview</strong></td></tr></table>
+          <p class="pi">Portfolio: AI Art Director challenge output + prompt that created it</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 2 - "Train Your Own AI"</h4></div><div class="dcn">
-          <table class="at"><tr><td>9:20-10:00</td><td><strong>How Does AI Learn?</strong> + Teachable Machine intro</td></tr><tr><td>10:30-11:30</td><td><strong>Challenge #2: Train Your Own AI</strong> - Rock/Paper/Scissors, Emotions, Objects</td></tr><tr><td>11:30-12:30</td><td><strong>Testing, Improving & Demo Showcase</strong></td></tr></table>
-          <p class="pi">Portfolio: Teachable Machine project + reflection</p>
+
+        <div class="dc"><div class="dh"><h4>Day 2 — "Train Your Own AI"</h4><span>Experience the process of training an AI model first-hand</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Quick Recap + Warm-up</strong></td></tr><tr><td>9:20–9:45</td><td><strong>How Does AI Learn?</strong> — Training data → patterns → predictions</td></tr><tr><td>9:45–10:00</td><td><strong>Introduction to Teachable Machine</strong> — Demo: train model to recognise gestures</td></tr><tr><td>10:15–10:30</td><td><strong>Guided Tutorial</strong> — Simple image classifier</td></tr><tr><td>10:30–11:30</td><td><strong>Challenge #2: Train Your Own AI</strong> — Rock/Paper/Scissors, Emotion recogniser, Object sorter</td></tr><tr><td>11:30–12:00</td><td><strong>Testing & Improving</strong> — Why doesn't it always work?</td></tr><tr><td>12:00–12:20</td><td><strong>Demo Showcase</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: Teachable Machine project (exported/screen recording) + reflection</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 4 - "Stay Safe Online"</h4></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:50</td><td><strong>Threat Landscape</strong> - breaches, scams, gaming accounts</td></tr><tr><td>9:50-10:15</td><td><strong>Password Power</strong> - cracking demos, password managers</td></tr><tr><td>10:30-11:00</td><td><strong>Spot the Scam</strong> - phishing identification</td></tr><tr><td>11:00-11:30</td><td><strong>Challenge #3: Phishing Awareness Campaign</strong></td></tr><tr><td>11:30-12:30</td><td><strong>Encryption Basics + Security Audit</strong></td></tr></table>
-          <p class="pi">Portfolio: Phishing Campaign + Security Checklist</p>
+
+        <div class="dc"><div class="dh"><h4>Day 4 — "Stay Safe Online"</h4><span>Understand cybersecurity threats and how to protect yourself</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Warm-up: Hack the Classroom</strong> — How many passwords can you guess?</td></tr><tr><td>9:20–9:50</td><td><strong>The Threat Landscape</strong> — Data breaches, scams, gaming accounts</td></tr><tr><td>9:50–10:15</td><td><strong>Password Power</strong> — Password cracking demos, password managers</td></tr><tr><td>10:30–11:00</td><td><strong>Spot the Scam</strong> — Identify phishing attempts</td></tr><tr><td>11:00–11:30</td><td><strong>Challenge #3: Phishing Awareness Campaign</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Encryption Basics</strong> — Create secret codes, why HTTPS matters</td></tr><tr><td>12:00–12:20</td><td><strong>Personal Security Audit</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: Phishing Awareness Campaign + Personal Security Checklist (private)</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 5 - "Crack the Code"</h4></div><div class="dcn">
-          <table class="at"><tr><td>9:00-9:30</td><td><strong>Why Learn to Code? + Replit Setup</strong></td></tr><tr><td>9:30-10:00</td><td><strong>Python Basics: Output & Input</strong></td></tr><tr><td>10:15-10:45</td><td><strong>Variables & Simple Logic</strong></td></tr><tr><td>10:45-11:30</td><td><strong>Challenge #4: Modify Password Checker</strong></td></tr><tr><td>11:30-12:30</td><td><strong>Showcase + Week 1 Reflection</strong></td></tr></table>
-          <p class="pi">Portfolio: Modified code + Week 1 reflection</p>
+
+        <div class="dc"><div class="dh"><h4>Day 5 — "Crack the Code"</h4><span>First taste of real programming with Python</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Why Learn to Code?</strong> — Careers, creativity, problem-solving</td></tr><tr><td>9:15–9:30</td><td><strong>Replit Setup</strong> — First line: print("Hello World!")</td></tr><tr><td>9:30–10:00</td><td><strong>Python Basics: Output & Input</strong></td></tr><tr><td>10:15–10:45</td><td><strong>Variables & Simple Logic</strong> — Build simple quiz game</td></tr><tr><td>10:45–11:30</td><td><strong>Challenge #4: Modify the Code</strong> — Improve password strength checker</td></tr><tr><td>11:30–12:00</td><td><strong>Showcase & Debugging</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Week 1 Reflection</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Week 2 Preview</strong></td></tr></table>
+          <p class="pi">Portfolio: Modified password checker code + Week 1 reflection</p>
         </div></div>
       </section>
-      <section><h2>Week 2: Team Project</h2>
-        <p><em>"Smart Tech, Safe Tech Competition"</em></p>
-        <table><thead><tr><th>Challenge</th><th>Description</th></tr></thead><tbody>
-          <tr><td><strong>AI for Good</strong></td><td>Build AI tool solving real problem (accessibility, education, environment)</td></tr>
-          <tr><td><strong>Cyber Defenders</strong></td><td>Create cybersecurity awareness campaign for school</td></tr>
-          <tr><td><strong>Code a Game</strong></td><td>Build text-based game or quiz in Python</td></tr>
-          <tr><td><strong>Future Tech Pitch</strong></td><td>Research and pitch AI/tech solution for world problem</td></tr>
+
+      <section><h2>Week 2: Team Project Challenge</h2><p><em>"The Smart Tech, Safe Tech Competition"</em></p>
+        <h3>The Brief</h3>
+        <p>Teams of 3–4 students choose ONE project challenge:</p>
+        <table><thead><tr><th>Challenge</th><th>Description</th><th>Appeal</th></tr></thead><tbody>
+          <tr><td>🤖 <strong>AI for Good</strong></td><td>Build AI tool using Teachable Machine that solves a real problem (accessibility, education, environment)</td><td>Creative problem-solvers</td></tr>
+          <tr><td>🛡️ <strong>Cyber Defenders</strong></td><td>Create cybersecurity awareness campaign for your school</td><td>Communicators & designers</td></tr>
+          <tr><td>🎮 <strong>Code a Game</strong></td><td>Build simple text-based game or quiz in Python</td><td>Aspiring programmers</td></tr>
+          <tr><td>🔮 <strong>Future Tech Pitch</strong></td><td>Research and pitch an AI/tech solution for a world problem</td><td>Big thinkers & presenters</td></tr>
+        </tbody></table>
+        <div class="hb"><h4>Requirements</h4><ul style="margin:0"><li>Must address a real problem or need</li><li>Must include working demonstration OR compelling presentation</li><li>Must consider ethical implications</li><li>All team members contribute to presentation</li></ul></div>
+
+        <div class="dc"><div class="dh"><h4>Day 8 — "Team Up & Define"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Week 2 Kickoff</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Team Formation</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Understanding Your Challenge</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Research Sprint</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Define Your Solution</strong></td></tr><tr><td>11:30–12:15</td><td><strong>Brainstorm & Plan</strong></td></tr><tr><td>12:15–12:30</td><td><strong>Team Check-in</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Problem statement, research notes, project plan, initial sketches</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 9 — "Build & Create"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–10:15</td><td><strong>Development Session 1</strong></td></tr><tr><td>10:30–10:45</td><td><strong>Skill Boost</strong> — Targeted help by challenge type</td></tr><tr><td>10:45–12:00</td><td><strong>Development Session 2</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Progress Showcase</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Planning for Day 11</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Working prototype or substantial draft</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 11 — "Refine & Prepare"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–10:15</td><td><strong>Development Session 3</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Peer Review Swap</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Final Refinements</strong></td></tr><tr><td>11:30–11:45</td><td><strong>Presentation Workshop</strong></td></tr><tr><td>11:45–12:20</td><td><strong>Presentation Preparation</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Final Prep</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Completed project, presentation materials</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 12 — "Present & Celebrate"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Final Prep Time</strong></td></tr><tr><td>9:20–9:30</td><td><strong>Competition Setup</strong></td></tr><tr><td>9:30–11:00</td><td><strong>Team Presentations</strong> — 5–7 mins + 3 mins Q&A</td></tr><tr><td>11:00–11:15</td><td><strong>Break + Judging</strong></td></tr><tr><td>11:15–11:45</td><td><strong>People's Choice Voting</strong></td></tr><tr><td>11:45–12:00</td><td><strong>Awards Ceremony</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Portfolio Completion</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Celebration & Close</strong></td></tr></table>
+        </div></div>
+      </section>
+
+      <section><h2>Assessment & Judging</h2>
+        <table><thead><tr><th>Criteria</th><th>Description</th><th>Points</th></tr></thead><tbody>
+          <tr><td>Problem Understanding</td><td>Did they clearly identify a real problem?</td><td>/20</td></tr>
+          <tr><td>Solution Quality</td><td>Does it work? Is it creative and effective?</td><td>/20</td></tr>
+          <tr><td>Technical/Creative Execution</td><td>Quality of AI model, campaign, code, or pitch</td><td>/20</td></tr>
+          <tr><td>Presentation</td><td>Clear, engaging, professional delivery?</td><td>/20</td></tr>
+          <tr><td>Teamwork & Ethics</td><td>Did everyone contribute? Ethical considerations?</td><td>/20</td></tr>
         </tbody></table>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+
+      <section><h2>Portfolio Contents</h2>
+        <table><thead><tr><th>Item</th><th>Day</th><th>Type</th></tr></thead><tbody>
+          <tr><td>AI Art Director output + prompt</td><td>Day 1</td><td>Individual</td></tr>
+          <tr><td>Teachable Machine project + reflection</td><td>Day 2</td><td>Individual</td></tr>
+          <tr><td>Phishing Awareness Campaign</td><td>Day 4</td><td>Individual</td></tr>
+          <tr><td>Modified Python code</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Week 1 Reflection</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Team Project (all materials)</td><td>Week 2</td><td>Team</td></tr>
+          <tr><td>Individual Contribution Statement</td><td>Day 12</td><td>Individual</td></tr>
+          <tr><td>Final Reflection</td><td>Day 12</td><td>Individual</td></tr>
+        </tbody></table>
+      </section>
+
+      <section><h2>Differentiation</h2>
+        <div class="tb"><h4>For Advanced Students</h4><ul><li>Deeper Python coding challenges</li><li>More complex Teachable Machine projects</li><li>Research AI ethics debates</li><li>Help peers as "tech support"</li></ul></div>
+        <div class="tb"><h4>For Students Needing Support</h4><ul><li>Focus on visual tools (Teachable Machine, Canva)</li><li>Pair programming for Python activities</li><li>Simplified code modification tasks</li><li>Role in team that plays to strengths</li></ul></div>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- ENTERPRISE -->
     <div id="ent" class="pg">
       <header class="hero"><h1>Enterprise & Leadership</h1><p class="hero-sub">Theme: "From Idea to Empire"</p></header>
       <section><h2>Programme Description</h2>
-        <p>Students think like entrepreneurs and lead like CEOs. They study successful companies and founders, then apply lessons to develop their own business concepts, culminating in a Dragons' Den-style pitch competition.</p>
+        <p>Students think like entrepreneurs and lead like CEOs. They'll study the world's most successful companies and founders to understand what drives extraordinary success, then apply those lessons to develop their own business concepts. The programme balances inspiration (learning from the greats) with practical application (building their own venture), culminating in a Dragons' Den-style pitch competition.</p>
+        <div class="hb"><h4>Tools & Software</h4><p style="margin:0"><strong>Software:</strong> Canva (presentations), Google Sheets/Excel (basic financials), research tools<br><strong>Final Deliverable:</strong> Business plan portfolio + pitch presentation</p></div>
         <h3>Key Learning Themes</h3>
-        <ul><li>What makes businesses succeed (and fail)</li><li>Traits of successful founders and leaders</li><li>Financial literacy fundamentals</li><li>Spotting opportunities</li><li>Pitching and persuasive communication</li><li>Teamwork and leadership</li></ul>
+        <ul><li>What makes businesses succeed (and fail)</li><li>Traits and habits of successful founders and leaders</li><li>Financial literacy fundamentals</li><li>Spotting opportunities and solving real problems</li><li>Pitching and persuasive communication</li><li>Teamwork and leadership in action</li></ul>
       </section>
-      <section><h2>Week 1 Syllabus</h2>
-        <div class="dc"><div class="dh"><h4>Day 1 - "What Makes Businesses Win?"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> Brand Blitz icebreaker, Netflix vs Blockbuster analysis, Case Study Deep Dive (Apple, Nike, Spotify, Minecraft), Company Analysis presentations</p>
-          <p class="pi">Portfolio: Company analysis + key lessons</p>
+
+      <section><h2>Week 1: Business & Leadership Bootcamp</h2><p><em>Individual challenges building core skills</em></p>
+        <div class="dc"><div class="dh"><h4>Day 1 — "What Makes Businesses Win?"</h4><span>Understand what separates successful businesses from failures</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:30</td><td><strong>Icebreaker: "Brand Blitz"</strong> — Show logos, students identify success factors</td></tr><tr><td>9:30–10:00</td><td><strong>Success vs Failure</strong> — Netflix vs Blockbuster analysis</td></tr><tr><td>10:15–10:45</td><td><strong>The Success Formula</strong> — Solving real problems, knowing customer, standing out</td></tr><tr><td>10:45–11:30</td><td><strong>Case Study Deep Dive</strong> — Groups analyse Apple, Nike, Spotify, YouTube, Minecraft</td></tr><tr><td>11:30–12:00</td><td><strong>Challenge #1: Company Analysis</strong> — 3-minute presentations</td></tr><tr><td>12:00–12:20</td><td><strong>Key Lessons Gallery</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up & Preview</strong></td></tr></table>
+          <p class="pi">Portfolio: Company analysis notes + key lessons learned</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 2 - "Learn from the Founders"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> Founder video clips, Founder Deep Dive research, "My Founder" presentations, Leadership Self-Assessment quiz</p>
-          <p class="pi">Portfolio: Founder research + leadership assessment</p>
+
+        <div class="dc"><div class="dh"><h4>Day 2 — "Learn from the Founders"</h4><span>Study successful entrepreneurs and identify leadership traits</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Quick Recap + Warm-up</strong></td></tr><tr><td>9:20–9:50</td><td><strong>Meet the Founders</strong> — Video clips of diverse entrepreneurs</td></tr><tr><td>9:50–10:15</td><td><strong>What Makes Great Leaders?</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Founder Deep Dive</strong> — Research ONE founder</td></tr><tr><td>11:00–11:30</td><td><strong>Challenge #2: "My Founder" Presentation</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Leadership Self-Assessment</strong> — What's YOUR style?</td></tr><tr><td>12:00–12:20</td><td><strong>Leadership in Action</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: Founder research worksheet + leadership self-assessment</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 4 - "Money Matters"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> "Would You Invest?" game, Business models (products, subscriptions, freemium), The Money Game simulation, Challenge: Price It Right</p>
-          <p class="pi">Portfolio: Price It Right + Money reflection</p>
+
+        <div class="dc"><div class="dh"><h4>Day 4 — "Money Matters"</h4><span>Build financial literacy and understand how businesses make money</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Warm-up: "Would You Invest?"</strong></td></tr><tr><td>9:20–9:50</td><td><strong>How Businesses Make Money</strong> — Revenue, costs, profit, business models</td></tr><tr><td>9:50–10:15</td><td><strong>The Money Game</strong> — Simulated business decisions</td></tr><tr><td>10:30–11:00</td><td><strong>Reading the Numbers</strong> — Simple financial statements</td></tr><tr><td>11:00–11:30</td><td><strong>Challenge #3: Price It Right</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Smart Money Decisions</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Entrepreneur Money Mistakes</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: "Price It Right" challenge + Money Decisions reflection</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 5 - "Spot the Opportunity"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> Problems = Opportunities, Problem Hunting (list 10 annoyances), Idea Generation, Challenge: 60-second Pitch</p>
+
+        <div class="dc"><div class="dh"><h4>Day 5 — "Spot the Opportunity"</h4><span>Learn to identify problems worth solving</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Quick Recap</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Problems = Opportunities</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Problem Hunting</strong> — List 10 annoying things</td></tr><tr><td>10:30–11:00</td><td><strong>Idea Generation Techniques</strong></td></tr><tr><td>11:00–11:45</td><td><strong>Challenge #4: Pitch Your Idea</strong> — One-page pitch, 60-second delivery</td></tr><tr><td>11:45–12:10</td><td><strong>Pitch Showcase</strong></td></tr><tr><td>12:10–12:20</td><td><strong>Week 1 Reflection</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Week 2 Preview</strong></td></tr></table>
           <p class="pi">Portfolio: Problem list, business idea one-pager, Week 1 reflection</p>
         </div></div>
       </section>
-      <section><h2>Week 2: Dragons' Den Challenge</h2>
-        <table><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody>
-          <tr><td><strong>Product Business</strong></td><td>Sustainable products, apps, gadgets, fashion</td></tr>
-          <tr><td><strong>Service Business</strong></td><td>Tutoring, pet care, event planning</td></tr>
-          <tr><td><strong>Social Enterprise</strong></td><td>Recycling, community project</td></tr>
-          <tr><td><strong>Innovation Challenge</strong></td><td>Improve existing product/system</td></tr>
+
+      <section><h2>Week 2: Dragons' Den Challenge</h2><p><em>"The LIA Startup Competition"</em></p>
+        <h3>The Brief</h3>
+        <p>Teams of 3–4 develop a business concept and pitch Dragons' Den style:</p>
+        <table><thead><tr><th>Category</th><th>Description</th><th>Examples</th></tr></thead><tbody>
+          <tr><td>🛍️ <strong>Product Business</strong></td><td>Create and sell a product</td><td>Sustainable products, apps, gadgets, fashion</td></tr>
+          <tr><td>🎯 <strong>Service Business</strong></td><td>Offer a service</td><td>Tutoring, pet care, event planning</td></tr>
+          <tr><td>🌍 <strong>Social Enterprise</strong></td><td>Solve social/environmental problem</td><td>Recycling, community project</td></tr>
+          <tr><td>💡 <strong>Innovation Challenge</strong></td><td>Improve something existing</td><td>Better school system, upgraded product</td></tr>
         </tbody></table>
-        <h3>Judging Criteria</h3>
-        <table><thead><tr><th>Criteria</th><th>Points</th></tr></thead><tbody>
-          <tr><td>Problem & Customer</td><td>/20</td></tr><tr><td>Solution & Innovation</td><td>/20</td></tr><tr><td>Business Viability</td><td>/20</td></tr><tr><td>Pitch Delivery</td><td>/20</td></tr><tr><td>Q&A Handling</td><td>/20</td></tr>
+        <div class="hb"><h4>Requirements</h4><ul style="margin:0"><li>Must solve a real problem for real people</li><li>Must have clear way to make money (or impact for social enterprise)</li><li>Must include simple financial projections</li><li>Professional pitch (5–7 minutes), all members contribute</li></ul></div>
+
+        <div class="dc"><div class="dh"><h4>Day 8 — "Team Up & Discover"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Week 2 Kickoff</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Team Formation</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Know Your Customer</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Problem Validation</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Solution Brainstorm</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Choose Your Direction</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Company Pitch Draft</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Team Check-in</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Customer profile, problem validation, solution chosen, company one-liner</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 9 — "Build Your Business"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Business Model Canvas</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Revenue Planning</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Cost Planning</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Profit Projection</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Competitive Edge</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Progress Presentations</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Planning for Day 11</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Business model canvas, financial projections, competitive analysis</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 11 — "Perfect Your Pitch"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Pitch Structure Workshop</strong> — Hook → Problem → Solution → Market → Model → Team → Ask</td></tr><tr><td>9:45–10:15</td><td><strong>Pitch Deck Creation</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Pitch Deck Continued</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Practice Round 1</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Refinement</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Practice Round 2</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Final Prep</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Final pitch deck, speaking roles, practice completed</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 12 — "Dragons' Den Final"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Final Prep & Warm-up</strong></td></tr><tr><td>9:20–9:30</td><td><strong>Dragons' Den Setup</strong> — Introduce Dragons (judges)</td></tr><tr><td>9:30–11:00</td><td><strong>The Pitches</strong> — 5–7 mins + 3–5 mins Q&A</td></tr><tr><td>11:00–11:15</td><td><strong>Break + Deliberation</strong></td></tr><tr><td>11:15–11:45</td><td><strong>People's Choice + Discussion</strong></td></tr><tr><td>11:45–12:00</td><td><strong>Awards Ceremony</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Portfolio Completion</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Celebration & Close</strong></td></tr></table>
+        </div></div>
+      </section>
+
+      <section><h2>Assessment & Judging</h2>
+        <table><thead><tr><th>Criteria</th><th>Description</th><th>Points</th></tr></thead><tbody>
+          <tr><td>Problem & Customer</td><td>Clear, real problem? Understand customer?</td><td>/20</td></tr>
+          <tr><td>Solution & Innovation</td><td>Creative and effective? Stands out?</td><td>/20</td></tr>
+          <tr><td>Business Viability</td><td>Model makes sense? Numbers realistic?</td><td>/20</td></tr>
+          <tr><td>Pitch Delivery</td><td>Clear, engaging, professional? Everyone contributed?</td><td>/20</td></tr>
+          <tr><td>Q&A Handling</td><td>Answered well? Showed deep understanding?</td><td>/20</td></tr>
         </tbody></table>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+
+      <section><h2>Portfolio Contents</h2>
+        <table><thead><tr><th>Item</th><th>Day</th><th>Type</th></tr></thead><tbody>
+          <tr><td>Company Analysis + Key Lessons</td><td>Day 1</td><td>Individual</td></tr>
+          <tr><td>Founder Research + Leadership Assessment</td><td>Day 2</td><td>Individual</td></tr>
+          <tr><td>"Price It Right" + Money Reflection</td><td>Day 4</td><td>Individual</td></tr>
+          <tr><td>Business Idea One-Pager</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Week 1 Reflection</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Business Model Canvas</td><td>Week 2</td><td>Team</td></tr>
+          <tr><td>Financial Projections</td><td>Week 2</td><td>Team</td></tr>
+          <tr><td>Pitch Deck</td><td>Week 2</td><td>Team</td></tr>
+          <tr><td>Individual Contribution Statement</td><td>Day 12</td><td>Individual</td></tr>
+          <tr><td>Final Reflection</td><td>Day 12</td><td>Individual</td></tr>
+        </tbody></table>
+      </section>
+
+      <section><h2>Differentiation</h2>
+        <div class="tb"><h4>For Advanced Students</h4><ul><li>More complex financial modelling</li><li>Research real market data</li><li>Lead team coordination</li><li>Prepare for tough Q&A</li><li>Mentor hesitant teammates</li></ul></div>
+        <div class="tb"><h4>For Students Needing Support</h4><ul><li>Simpler calculations with templates</li><li>Guided worksheets</li><li>Speaking role matched to comfort</li><li>Pair with supportive teammate</li><li>Extra instructor check-ins</li></ul></div>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- GLOBAL STUDIES -->
     <div id="glo" class="pg">
       <header class="hero"><h1>Global Studies & Psychology</h1><p class="hero-sub">Theme: "Understand Your World"</p></header>
       <section><h2>Programme Description</h2>
-        <p>Students explore the biggest questions about people and the planet. Why do we think and act the way we do? How do cultures shape us? This combines psychology (understanding the mind) with global awareness (understanding our world).</p>
+        <p>Students explore the biggest questions about people and the planet. Why do we think and act the way we do? How do cultures shape us? What are the world's most pressing challenges and how can we solve them? This programme combines the fascination of psychology (understanding the mind) with the importance of global awareness (understanding our world), developing critical thinkers who can research, analyse, and communicate about complex issues.</p>
+        <div class="hb"><h4>Tools & Software</h4><p style="margin:0"><strong>Software:</strong> Canva (presentations), Google Forms (surveys), research tools<br><strong>Final Deliverable:</strong> Research portfolio + team presentation</p></div>
         <h3>Key Learning Themes</h3>
-        <ul><li>How the mind works</li><li>Social influence and social media psychology</li><li>Cultural differences and identity</li><li>Mental health awareness</li><li>Global challenges</li><li>Research skills and evidence-based thinking</li></ul>
+        <ul><li>How the mind works and why we behave the way we do</li><li>Social influence, group behaviour, and social media psychology</li><li>Cultural differences and what shapes identity</li><li>Mental health awareness and wellbeing</li><li>Global challenges and how to think about solutions</li><li>Research skills and evidence-based thinking</li></ul>
       </section>
-      <section><h2>Week 1 Syllabus</h2>
-        <div class="dc"><div class="dh"><h4>Day 1 - "Why Do We Do What We Do?"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> "Two Truths and a Lie About Your Brain", Optical Illusions & Perception, Memory Experiment, Psychology in Your Life challenge</p>
-          <p class="pi">Portfolio: Psychology examples + questions to explore</p>
+
+      <section><h2>Week 1: Psychology & Global Awareness Bootcamp</h2><p><em>Individual challenges building core skills</em></p>
+        <div class="dc"><div class="dh"><h4>Day 1 — "Why Do We Do What We Do?"</h4><span>Introduction to psychology - spark curiosity about the human mind</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:30</td><td><strong>Icebreaker: "Two Truths and a Lie... About Your Brain"</strong></td></tr><tr><td>9:30–10:00</td><td><strong>What is Psychology?</strong> — The science of mind and behaviour, career paths</td></tr><tr><td>10:15–10:45</td><td><strong>Optical Illusions & Perception</strong> — How your brain tricks you</td></tr><tr><td>10:45–11:15</td><td><strong>Memory Experiment</strong> — Live experiment testing short-term memory</td></tr><tr><td>11:15–11:45</td><td><strong>Challenge #1: Psychology in Your Life</strong></td></tr><tr><td>11:45–12:15</td><td><strong>The Big Questions</strong></td></tr><tr><td>12:15–12:30</td><td><strong>Wrap-up & Preview</strong></td></tr></table>
+          <p class="pi">Portfolio: "Psychology in My Life" examples + questions to explore</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 2 - "The Power of Others"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> Conformity experiments, Classroom conformity challenge, Social Media & The Mind, Challenge: Social Media Analysis</p>
-          <p class="pi">Portfolio: Social Media Analysis + reflection</p>
+
+        <div class="dc"><div class="dh"><h4>Day 2 — "The Power of Others"</h4><span>Explore social psychology - how others influence us</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Quick Recap + Warm-up</strong></td></tr><tr><td>9:20–9:50</td><td><strong>Conformity & Peer Pressure</strong> — Classic experiments</td></tr><tr><td>9:50–10:15</td><td><strong>The Conformity Challenge</strong> — Live classroom experiment</td></tr><tr><td>10:30–11:00</td><td><strong>Social Media & The Mind</strong> — Psychology behind scrolling</td></tr><tr><td>11:00–11:30</td><td><strong>Challenge #2: Social Media Analysis</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Influence & Persuasion</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Reflection: Your Social World</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: Social Media Analysis + personal reflection</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 4 - "A World of Difference"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> "Where I'm From" sharing, Cultural Differences Activity, Identity Wheel, Challenge: Cultural Comparison research</p>
-          <p class="pi">Portfolio: Identity wheel + Cultural comparison</p>
+
+        <div class="dc"><div class="dh"><h4>Day 4 — "A World of Difference"</h4><span>Explore cultural psychology and global perspectives</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Warm-up: "Where I'm From"</strong></td></tr><tr><td>9:20–9:50</td><td><strong>What is Culture?</strong> — Values, norms, traditions</td></tr><tr><td>9:50–10:15</td><td><strong>Cultural Differences Activity</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Identity & Belonging</strong> — Identity wheel activity</td></tr><tr><td>11:00–11:30</td><td><strong>Challenge #3: Cultural Comparison</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Globalisation: Connected World</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Stereotypes & Understanding</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Wrap-up</strong></td></tr></table>
+          <p class="pi">Portfolio: Identity wheel + Cultural comparison research</p>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 5 - "Global Challenges, Local Action"</h4></div><div class="dcn">
-          <p><strong>Activities:</strong> World's Biggest Challenges overview, Research Skills Workshop, Challenge: Global Issue Brief</p>
+
+        <div class="dc"><div class="dh"><h4>Day 5 — "Global Challenges, Local Action"</h4><span>Explore major global issues and develop research skills</span></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Quick Recap</strong></td></tr><tr><td>9:15–9:45</td><td><strong>The World's Biggest Challenges</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Issue Exploration</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Research Skills Workshop</strong></td></tr><tr><td>11:00–11:45</td><td><strong>Challenge #4: Global Issue Brief</strong></td></tr><tr><td>11:45–12:10</td><td><strong>Brief Presentations</strong></td></tr><tr><td>12:10–12:20</td><td><strong>Week 1 Reflection</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Week 2 Preview</strong></td></tr></table>
           <p class="pi">Portfolio: Global Issue Brief + Week 1 reflection</p>
         </div></div>
       </section>
-      <section><h2>Week 2: Research Showcase</h2>
-        <table><thead><tr><th>Challenge</th><th>Description</th></tr></thead><tbody>
-          <tr><td><strong>Psychology Investigation</strong></td><td>Design and conduct simple study</td></tr>
-          <tr><td><strong>Global Issue Deep Dive</strong></td><td>Research challenge, propose solutions</td></tr>
-          <tr><td><strong>Mental Health Matters</strong></td><td>Research teen mental health, create resources</td></tr>
-          <tr><td><strong>Culture & Identity Project</strong></td><td>Creative format exploration</td></tr>
+
+      <section><h2>Week 2: Research Project Challenge</h2><p><em>"The LIA Research Showcase"</em></p>
+        <h3>The Brief</h3>
+        <p>Teams of 3–4 choose ONE research challenge:</p>
+        <table><thead><tr><th>Challenge</th><th>Description</th><th>Appeal</th></tr></thead><tbody>
+          <tr><td>🧠 <strong>Psychology Investigation</strong></td><td>Design and conduct a simple study (survey, observation, experiment)</td><td>Curious investigators</td></tr>
+          <tr><td>🌍 <strong>Global Issue Deep Dive</strong></td><td>Research a global challenge. Propose evidence-based solutions</td><td>World changers</td></tr>
+          <tr><td>💭 <strong>Mental Health Matters</strong></td><td>Research teen mental health. Create peer resources</td><td>Peer supporters</td></tr>
+          <tr><td>🎭 <strong>Culture & Identity Project</strong></td><td>Explore cultural topic through creative format</td><td>Story tellers</td></tr>
+        </tbody></table>
+        <div class="hb"><h4>Requirements</h4><ul style="margin:0"><li>Based on research and evidence</li><li>Multiple sources</li><li>Consider different perspectives</li><li>All team members contribute</li><li>Explain "So what?" — why does this matter?</li></ul></div>
+
+        <div class="dc"><div class="dh"><h4>Day 8 — "Team Up & Question"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Week 2 Kickoff</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Team Formation</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Developing a Research Question</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Question Workshop</strong></td></tr><tr><td>11:00–11:30</td><td><strong>Research Planning</strong></td></tr><tr><td>11:30–12:00</td><td><strong>Initial Research</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Team Check-in</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Planning for Day 9</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Research question, plan, initial sources</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 9 — "Investigate & Discover"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Research Session 1</strong></td></tr><tr><td>9:45–10:15</td><td><strong>Skill Boost</strong></td></tr><tr><td>10:30–11:15</td><td><strong>Research Session 2</strong></td></tr><tr><td>11:15–11:45</td><td><strong>Making Sense of Findings</strong></td></tr><tr><td>11:45–12:15</td><td><strong>Progress Presentations</strong></td></tr><tr><td>12:15–12:30</td><td><strong>Planning for Day 11</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Research notes, evidence, initial findings</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 11 — "Conclude & Create"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:15</td><td><strong>Morning Check-in</strong></td></tr><tr><td>9:15–9:45</td><td><strong>Drawing Conclusions</strong></td></tr><tr><td>9:45–10:15</td><td><strong>The "So What?" Factor</strong></td></tr><tr><td>10:30–11:00</td><td><strong>Presentation Workshop</strong></td></tr><tr><td>11:00–11:45</td><td><strong>Create Presentation</strong></td></tr><tr><td>11:45–12:15</td><td><strong>Practice Round</strong></td></tr><tr><td>12:15–12:30</td><td><strong>Final Prep</strong></td></tr></table>
+          <p class="pi">Team Deliverable: Completed presentation, roles assigned</p>
+        </div></div>
+
+        <div class="dc"><div class="dh"><h4>Day 12 — "Research Showcase"</h4></div><div class="dcn">
+          <table class="at"><tr><td>9:00–9:20</td><td><strong>Final Prep Time</strong></td></tr><tr><td>9:20–9:30</td><td><strong>Showcase Setup</strong></td></tr><tr><td>9:30–11:00</td><td><strong>Team Presentations</strong> — 5–7 mins + 3 mins Q&A</td></tr><tr><td>11:00–11:15</td><td><strong>Break + Judging</strong></td></tr><tr><td>11:15–11:45</td><td><strong>People's Choice + Discussion</strong></td></tr><tr><td>11:45–12:00</td><td><strong>Awards Ceremony</strong></td></tr><tr><td>12:00–12:20</td><td><strong>Portfolio Completion</strong></td></tr><tr><td>12:20–12:30</td><td><strong>Celebration & Close</strong></td></tr></table>
+        </div></div>
+      </section>
+
+      <section><h2>Assessment & Judging</h2>
+        <table><thead><tr><th>Criteria</th><th>Description</th><th>Points</th></tr></thead><tbody>
+          <tr><td>Research Question</td><td>Clear, focused, interesting?</td><td>/20</td></tr>
+          <tr><td>Evidence & Sources</td><td>Reliable sources? Sufficient evidence?</td><td>/20</td></tr>
+          <tr><td>Analysis & Conclusions</td><td>Made sense of findings? Supported by evidence?</td><td>/20</td></tr>
+          <tr><td>Significance</td><td>Explained why it matters?</td><td>/20</td></tr>
+          <tr><td>Presentation & Teamwork</td><td>Clear delivery? Everyone contributed?</td><td>/20</td></tr>
         </tbody></table>
       </section>
-      <section><h2>Sensitive Topics Guidance</h2>
-        <div class="gb"><h4>Mental Health</h4><ul><li>Keep discussions age-appropriate</li><li>Focus on awareness and reducing stigma</li><li>Have support resources available</li><li>Don't require personal disclosure</li></ul></div>
-        <div class="gb"><h4>Global Issues</h4><ul><li>Balance problems with solutions</li><li>Be mindful of personally affected students</li><li>Avoid graphic content</li></ul></div>
+
+      <section><h2>Portfolio Contents</h2>
+        <table><thead><tr><th>Item</th><th>Day</th><th>Type</th></tr></thead><tbody>
+          <tr><td>"Psychology in My Life" + Questions</td><td>Day 1</td><td>Individual</td></tr>
+          <tr><td>Social Media Analysis + Reflection</td><td>Day 2</td><td>Individual</td></tr>
+          <tr><td>Identity Wheel + Cultural Comparison</td><td>Day 4</td><td>Individual</td></tr>
+          <tr><td>Global Issue Brief</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Week 1 Reflection</td><td>Day 5</td><td>Individual</td></tr>
+          <tr><td>Research Question & Plan</td><td>Day 8</td><td>Team</td></tr>
+          <tr><td>Research Notes & Evidence</td><td>Day 9</td><td>Team</td></tr>
+          <tr><td>Final Presentation</td><td>Day 11</td><td>Team</td></tr>
+          <tr><td>Individual Contribution Statement</td><td>Day 12</td><td>Individual</td></tr>
+          <tr><td>Final Reflection</td><td>Day 12</td><td>Individual</td></tr>
+        </tbody></table>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+
+      <section><h2>Sensitive Topics Guidance</h2>
+        <p>This track may touch on sensitive areas. Instructors should follow these guidelines:</p>
+        <div class="gb"><h4>Mental Health</h4><ul><li>Keep discussions age-appropriate and general</li><li>Focus on awareness and reducing stigma</li><li>Have support resources available</li><li>Don't require personal disclosure</li><li>Know referral pathways if concerns arise</li></ul></div>
+        <div class="gb"><h4>Global Issues</h4><ul><li>Present challenges without causing anxiety</li><li>Balance problems with solutions and agency</li><li>Be mindful of students personally affected</li><li>Avoid graphic content</li></ul></div>
+        <div class="gb"><h4>Cultural Topics</h4><ul><li>Celebrate diversity without stereotyping</li><li>Create safe space for sharing</li><li>Address misconceptions sensitively</li><li>Ensure all backgrounds feel respected</li></ul></div>
+        <div class="tb"><h4>General Guidelines</h4><ul><li>Establish ground rules for respectful discussion</li><li>Allow students to pass on personal questions</li><li>Check in individually if students seem affected</li><li>Maintain confidentiality where appropriate</li></ul></div>
+      </section>
+
+      <section><h2>Differentiation</h2>
+        <div class="tb"><h4>For Advanced Students</h4><ul><li>More complex research questions</li><li>Additional sources and deeper analysis</li><li>Lead methodology design</li><li>Explore academic articles</li><li>Extended Q&A preparation</li></ul></div>
+        <div class="tb"><h4>For Students Needing Support</h4><ul><li>Structured research templates</li><li>Pre-selected source lists</li><li>Simplified analysis frameworks</li><li>Speaking role matched to comfort</li><li>Extra instructor guidance</li></ul></div>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- ENRICHMENT -->
     <div id="enr" class="pg">
       <header class="hero"><h1>Enrichment Programme</h1><p class="hero-sub">Personalise your afternoon experience</p></header>
-      <section><h2>Afternoon Activities (2:00-5:00pm)</h2>
-        <p>Delivered by Loughborough Sport on non-excursion days. Students choose daily.</p>
+      <section><h2>Afternoon Activities (2:00–5:00pm)</h2>
+        <p>Delivered by Loughborough Sport on non-excursion days. Students choose daily from four streams. All coaching staff, sports facilities, equipment, and materials provided by Loughborough Sport.</p>
         <div class="ag">
-          <div class="ac"><h4>Sports & Athletics</h4><p>Access Loughborough's world-class facilities - the same venues used to train Olympic athletes.</p><ul class="al"><li>Football</li><li>Basketball</li><li>Volleyball</li><li>Swimming</li><li>Tennis</li><li>Athletics</li><li>Cricket</li><li>Badminton</li></ul></div>
+          <div class="ac"><h4>Sports & Athletics</h4><p>Access Loughborough's world-class facilities — the same venues used to train Olympic athletes.</p><ul class="al"><li>Football</li><li>Basketball</li><li>Volleyball</li><li>Rugby</li><li>Cricket</li><li>Swimming</li><li>Tennis</li><li>Badminton</li><li>Athletics</li><li>Gym/Fitness</li></ul></div>
           <div class="ac"><h4>Wellness & Movement</h4><p>Focus on mindfulness, flexibility, and holistic wellbeing.</p><ul class="al"><li>Yoga</li><li>Pilates</li><li>Zumba</li><li>Dance</li><li>Stretching</li><li>Mindfulness & Meditation</li></ul></div>
           <div class="ac"><h4>Creative Workshops</h4><p>Express yourself through various creative mediums.</p><ul class="al"><li>Arts and crafts</li><li>Painting</li><li>Music</li><li>Photography</li><li>Drama/Theatre</li></ul></div>
           <div class="ac"><h4>English Enhancement</h4><p>Improve English language skills in a supportive environment.</p><ul class="al"><li>English language development</li><li>Communication skills</li><li>Conversational practice</li></ul></div>
         </div>
       </section>
-      <section><h2>Evening Social Activities (7:30-9:00pm)</h2>
+      <section><h2>Evening Social Activities (7:30–9:00pm)</h2>
         <p>All students together each evening:</p>
         <ul><li>Quiz nights and trivia</li><li>Film screenings</li><li>Talent shows</li><li>Game nights</li><li>Cultural exchange evenings</li><li>Karaoke</li><li>Team competitions</li></ul>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- EXCURSIONS -->
     <div id="exc" class="pg">
       <header class="hero"><h1>Excursions & Cultural Immersion</h1><p class="hero-sub">Three countries, three capitals, countless memories</p></header>
       <section><h2>Three UK Capital Cities</h2>
-        <p>Three full-day excursions managed by Timipado:</p>
-        <div class="cc"><div class="ch"><h3>England - London</h3><span class="cb">Day 3</span></div><div class="ccn">
+        <p>Three full-day excursions to UK capital cities, managed by Timipado:</p>
+        <div class="cc"><div class="ch"><h3>England — London</h3><span class="cb">Day 3</span></div><div class="ccn">
           <h4>Schedule</h4><p>Depart 8:00am, return by 6:00pm for dinner on campus</p>
           <h4>Experience</h4><ul><li>Westminster: Big Ben, Parliament, Westminster Abbey</li><li>Buckingham Palace and St James's Park</li><li>South Bank walk</li><li>British Museum or Natural History Museum</li><li>Covent Garden</li></ul>
         </div></div>
-        <div class="cc"><div class="ch"><h3>Scotland - Edinburgh</h3><span class="cb">Day 6</span></div><div class="ccn">
+        <div class="cc"><div class="ch"><h3>Scotland — Edinburgh</h3><span class="cb">Day 6</span></div><div class="ccn">
           <h4>Schedule</h4><p>Depart 8:00am, full day with dinner in Edinburgh, late return</p>
           <h4>Experience</h4><ul><li>Edinburgh Castle</li><li>Royal Mile walk</li><li>Arthur's Seat (optional hike)</li><li>Scottish National Museum</li><li>Authentic Scottish dinner</li></ul>
         </div></div>
-        <div class="cc"><div class="ch"><h3>Wales - Cardiff</h3><span class="cb">Day 10</span></div><div class="ccn">
+        <div class="cc"><div class="ch"><h3>Wales — Cardiff</h3><span class="cb">Day 10</span></div><div class="ccn">
           <h4>Schedule</h4><p>Depart 8:00am, full day with dinner in Cardiff, late return</p>
           <h4>Experience</h4><ul><li>Cardiff Castle</li><li>Cardiff Bay and Millennium Centre</li><li>Principality Stadium</li><li>National Museum Cardiff</li><li>Welsh cultural experience</li></ul>
         </div></div>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- SPECIAL EXPERIENCES -->
     <div id="spe" class="pg">
       <header class="hero"><h1>Special Experiences</h1><p class="hero-sub">Delivered by Loughborough Sport and University departments</p></header>
       <section><h2>Programme Highlights</h2>
-        <div class="dc"><div class="dh"><h4>Day 4 - Sport Science Day</h4></div><div class="dcn">
+        <p>All staffing, facilities, equipment, and guest speakers provided by Loughborough Sport/University.</p>
+        <div class="dc"><div class="dh"><h4>Day 4 — Sport Science Day</h4></div><div class="dcn">
           <p>All students together for performance workshops:</p>
-          <ul><li><strong>Performance Nutrition Workshop</strong> - Fueling athletic performance</li><li><strong>Sports Psychology Workshop</strong> - Mental preparation and focus</li><li><strong>Strength & Conditioning Workshop</strong> - Training principles</li></ul>
+          <ul><li><strong>Performance Nutrition Workshop</strong> — Fueling athletic performance</li><li><strong>Sports Psychology Workshop</strong> — Mental preparation and focus</li><li><strong>Strength & Conditioning Workshop</strong> — Training principles</li></ul>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 5 - Campus Discovery</h4></div><div class="dcn">
+        <div class="dc"><div class="dh"><h4>Day 5 — Campus Discovery</h4></div><div class="dcn">
           <p>Explore Loughborough University's impressive facilities:</p>
-          <ul><li><strong>DigiLabs Tour</strong> - Hands-on technology experiences</li><li><strong>University Facility Exploration</strong> - See where students study and live</li><li><strong>Innovation Hubs</strong> - Where research meets real-world application</li></ul>
+          <ul><li><strong>DigiLabs Tour</strong> — Hands-on technology experiences</li><li><strong>University Facility Exploration</strong> — See where students study and live</li><li><strong>Innovation Hubs</strong> — Where research meets real-world application</li></ul>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 11 - Sports Science Lab Experience</h4></div><div class="dcn">
-          <ul><li><strong>Lab Tour</strong> - Behind the scenes at world-class facilities</li><li><strong>Performance Testing</strong> - Speed, reaction time, VO2 max, movement analysis</li><li><strong>Guest Lecture: Ben Ahern</strong> - "Managing Elite Athletes at the Olympics"</li></ul>
+        <div class="dc"><div class="dh"><h4>Day 11 — Sports Science Lab Experience</h4></div><div class="dcn">
+          <ul><li><strong>Lab Tour</strong> — Behind the scenes at world-class facilities</li><li><strong>Performance Testing</strong> — Speed, reaction time, VO2 max, movement analysis</li><li><strong>Guest Lecture: Ben Ahern</strong> — "Managing Elite Athletes at the Olympics"</li></ul>
         </div></div>
-        <div class="dc"><div class="dh"><h4>Day 12 - Graduation Ceremony</h4></div><div class="dcn">
+        <div class="dc"><div class="dh"><h4>Day 12 — Graduation Ceremony</h4></div><div class="dcn">
           <ul><li>Final project presentations</li><li>Certificate presentation</li><li>Awards for each track</li><li>Celebration disco</li></ul>
         </div></div>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p></footer>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
+    </div>
+
+    <!-- OUTCOMES -->
+    <div id="out" class="pg">
+      <header class="hero"><h1>Programme Outcomes</h1><p class="hero-sub">What students take away</p></header>
+      <section><h2>Students completing the programme receive:</h2>
+        <ol>
+          <li><strong>Certificate of Completion</strong> — Loughborough Innovation Academy credential</li>
+          <li><strong>Project Portfolio</strong> — Demonstrating skills and achievements in chosen track</li>
+          <li><strong>University Experience</strong> — Authentic preview of campus life and academic rigour</li>
+          <li><strong>Cultural Immersion</strong> — Understanding of UK through three-country exploration</li>
+          <li><strong>International Network</strong> — Connections with peers from around the world</li>
+        </ol>
+      </section>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p></footer>
     </div>
 
     <!-- PARTNERSHIP -->
     <div id="par" class="pg">
       <header class="hero"><h1>Partnership Information</h1><p class="hero-sub">Staffing requirements and next steps</p></header>
       <section><h2>Staffing Requirements</h2>
-        <p>All academic and enrichment staff recruited by Loughborough University/Loughborough Sport.</p>
+        <p>All academic and enrichment staff to be recruited and employed by Loughborough University/Loughborough Sport.</p>
         <h3>Academic Staffing</h3>
-        <p><strong>Recommended:</strong> 3-4 instructors per academic track</p>
+        <p><strong>Recommended:</strong> 3–4 instructors per academic track</p>
         <table><thead><tr><th>Students per Track</th><th>With 3 Staff</th><th>With 4 Staff</th></tr></thead><tbody>
-          <tr><td>12-25 students</td><td>1:4-8 ratio</td><td>1:3-6 ratio</td></tr>
-          <tr><td>25-50 students</td><td>1:8-17 ratio</td><td>1:6-12 ratio</td></tr>
+          <tr><td>12–25 students</td><td>1:4–8 ratio</td><td>1:3–6 ratio</td></tr>
+          <tr><td>25–50 students</td><td>1:8–17 ratio</td><td>1:6–12 ratio</td></tr>
         </tbody></table>
-        <p><strong>Total Academic Staff Required:</strong> 12-16 instructors across all four tracks</p>
+        <p><strong>Note:</strong> For sessions with 50–100 total students, expect 12–25 students per track (assuming even distribution across four tracks).</p>
+        <p><strong>Total Academic Staff Required:</strong> 12–16 instructors across all four tracks</p>
         <h3>Hours Per Instructor</h3>
         <table><thead><tr><th>Activity</th><th>Hours</th></tr></thead><tbody>
           <tr><td>Teaching (8 days × 3.5 hours)</td><td>28 hours</td></tr>
@@ -460,14 +728,14 @@
       <section><h2>Next Steps</h2>
         <p>To progress this partnership:</p>
         <ol>
-          <li><strong>Curriculum Development</strong> - Finalise syllabi for remaining tracks with relevant departments</li>
-          <li><strong>Staffing Coordination</strong> - Identify and recruit instructors from university departments</li>
-          <li><strong>Facility Requirements</strong> - Confirm teaching spaces, computer access, and equipment</li>
-          <li><strong>Formal Agreement</strong> - Draft partnership agreement with responsibilities and commercial terms</li>
-          <li><strong>Timeline</strong> - Establish milestones for programme readiness by July 2026</li>
+          <li><strong>Curriculum Development</strong> — Finalise syllabi for remaining tracks with relevant departments</li>
+          <li><strong>Staffing Coordination</strong> — Identify and recruit instructors from university departments</li>
+          <li><strong>Facility Requirements</strong> — Confirm teaching spaces, computer access, and equipment</li>
+          <li><strong>Formal Agreement</strong> — Draft partnership agreement with responsibilities and commercial terms</li>
+          <li><strong>Timeline</strong> — Establish milestones for programme readiness by July 2026</li>
         </ol>
       </section>
-      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Imomotebegha</p><p>This document is confidential and intended for discussion purposes with Loughborough University partners.</p></footer>
+      <footer class="ft"><p><strong>Prepared by:</strong> Timipado Ltd</p><p>This document is confidential and intended for discussion purposes with Loughborough University partners.</p></footer>
     </div>
   </main>
 </div>
@@ -476,7 +744,8 @@ function sp(p){
   document.querySelectorAll('.pg').forEach(x=>x.classList.remove('active'));
   document.querySelectorAll('.nl').forEach(x=>x.classList.remove('active'));
   document.getElementById(p).classList.add('active');
-  document.querySelector(`[data-page="${p}"]`).classList.add('active');
+  const nav=document.querySelector(`[data-page="${p}"]`);
+  if(nav)nav.classList.add('active');
   window.scrollTo(0,0);
 }
 </script>
